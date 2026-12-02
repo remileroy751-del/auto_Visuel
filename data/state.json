@@ -305,6 +305,15 @@
     "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
     "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20261202_052243.mp4"
    }
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:45",
+   "headline": "Offre limitée : les places partent vite.",
+   "results": {
+    "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
+    "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20261202_154516.mp4"
+   }
   }
  ]
 }
