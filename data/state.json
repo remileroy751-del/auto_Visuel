@@ -791,6 +791,15 @@
     "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
     "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20261231_155716.mp4"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:53",
+   "headline": "Une seule formation. Zéro excuse.",
+   "results": {
+    "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
+    "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20270101_005330.mp4"
+   }
   }
  ]
 }
