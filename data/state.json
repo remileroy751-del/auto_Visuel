@@ -818,6 +818,15 @@
     "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
     "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20270102_005356.mp4"
    }
+  },
+  {
+   "date": "2027-01-02",
+   "time": "15:02",
+   "headline": "Ils ont commencé comme toi. Regarde où ils en sont.",
+   "results": {
+    "facebook": "erreur: FB_PAGE_ID / FB_PAGE_TOKEN manquants dans .env",
+    "tiktok": "erreur: Aucun token TikTok (TIKTOK_ACCESS_TOKEN ou TIKTOK_REFRESH_TOKEN + clés) | copie manuelle: /home/runner/work/auto_Visuel/auto_Visuel/output/tiktok_a_poster/20270102_150247.mp4"
+   }
   }
  ]
 }
